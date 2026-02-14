@@ -1,0 +1,2 @@
+C:/flutterapp/book__share/android/app/.cxx/RelWithDebInfo/624a425f/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/flutterapp/book__share/android/app/.cxx/RelWithDebInfo/624a425f/armeabi-v7a/CMakeFiles/rebuild_cache.dir
